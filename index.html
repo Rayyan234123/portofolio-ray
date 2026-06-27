@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio Rayyan — Finance & Accounting">
+    <title>Rayyan | Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            margin: 0;
+            font-family: Inter, "Segoe UI", Roboto, sans-serif;
+            background: #020617;
+            color: #e2e8f0;
+        }
+        a { color: inherit; text-decoration: none; }
+        .page-shell {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+        }
+        .section-wrap {
+            padding: 6rem 0;
+        }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 2rem;
+            align-items: center;
+        }
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.55rem 0.9rem;
+            border-radius: 999px;
+            background: rgba(99, 102, 241, 0.15);
+            color: #c7d2fe;
+            font-size: 0.9rem;
+        }
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1rem;
+        }
+        .timeline-item {
+            position: relative;
+            padding-left: 1.25rem;
+            border-left: 1px solid rgba(99, 102, 241, 0.25);
+        }
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            left: -0.35rem;
+            top: 0.3rem;
+            width: 0.7rem;
+            height: 0.7rem;
+            border-radius: 50%;
+            background: #6366f1;
+        }
+        @media (max-width: 900px) {
+            .hero-grid,
+            .card-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+    <div class="glow-orb" style="top: 4rem; left: -2rem;"></div>
+    <div class="glow-orb" style="right: -4rem; bottom: 10rem; animation-delay: 2s;"></div>
+
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50" style="padding-top: 1rem;">
+        <div class="page-shell">
+            <div class="glass" style="display: flex; justify-content: space-between; align-items: center; border-radius: 999px; padding: 0.9rem 1.2rem;">
+                <a href="#home" class="gradient-text" style="font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;">Rayyan</a>
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#experience" class="nav-link">Experience</a>
+                    <a href="#service" class="nav-link">Service</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main id="home">
+        <section class="section-wrap" style="padding-top: 8rem;">
+            <div class="page-shell hero-grid">
+                <div>
+                    <span class="pill">✨ Finance & Accounting Specialist</span>
+                    <h1 style="font-size: clamp(2.2rem, 4vw, 3.6rem); line-height: 1.1; margin: 1rem 0;">
+                        Selamat datang di <span class="gradient-text">portofolio saya</span>
+                    </h1>
+                    <p style="font-size: 1.05rem; line-height: 1.8; color: #cbd5e1; max-width: 640px;">
+                        Saya Rayyan, seorang profesional di bidang finance & accounting yang fokus pada pengelolaan keuangan, pelaporan akuntansi, dan efisiensi proses bisnis.
+                    </p>
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem;">
+                        <a href="#contact" class="glass-card" style="padding: 0.9rem 1.2rem; border-radius: 999px; display: inline-block;">Hubungi Saya</a>
+                        <a href="#about" class="glass" style="padding: 0.9rem 1.2rem; border-radius: 999px; display: inline-block;">Lihat Profil</a>
+                    </div>
+                </div>
+                <div class="glass-card" style="padding: 1.5rem; border-radius: 1.5rem;">
+                    <h3 style="margin-top: 0;">Ringkasan Singkat</h3>
+                    <p style="line-height: 1.8; color: #cbd5e1;">
+                        Saya membantu tim atau bisnis menjaga kesehatan finansial melalui pencatatan yang tertib, analisis keuangan, dan dukungan administrasi yang konsisten.
+                    </p>
+                    <div style="display: grid; gap: 0.75rem; margin-top: 1rem;">
+                        <div class="glass" style="padding: 0.8rem 1rem; border-radius: 1rem;">📊 Pengelolaan laporan keuangan</div>
+                        <div class="glass" style="padding: 0.8rem 1rem; border-radius: 1rem;">🧾 Penyusunan dokumen akuntansi</div>
+                        <div class="glass" style="padding: 0.8rem 1rem; border-radius: 1rem;">⚙️ Optimasi proses kerja</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section-wrap">
+            <div class="page-shell">
+                <div class="hero-grid">
+                    <div class="glass-card" style="padding: 1.5rem; border-radius: 1.5rem; min-height: 320px; display: flex; align-items: center; justify-content: center;">
+                        <div style="width: 220px; height: 220px; border-radius: 50%; background: linear-gradient(135deg, #6366f1, #8b5cf6); display: flex; align-items: center; justify-content: center; font-size: 4rem; font-weight: 700;">R</div>
+                    </div>
+                    <div>
+                        <h2 class="gradient-text" style="margin-bottom: 0.6rem;">Tentang Saya</h2>
+                        <p style="line-height: 1.8; color: #cbd5e1;">
+                            Saya adalah seseorang yang tertarik pada detail, konsistensi, dan kualitas kerja. Dalam bidang finance & accounting, saya berfokus pada menjaga data tetap rapih, laporan akurat, dan proses kerja berjalan tertib.
+                        </p>
+                        <p style="line-height: 1.8; color: #cbd5e1;">
+                            Pengalaman saya membantu saya memahami pentingnya ketelitian, komunikasi yang jelas, dan keputusan berbasis data untuk mendukung pertumbuhan bisnis secara sehat.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section-wrap">
+            <div class="page-shell">
+                <h2 class="gradient-text" style="margin-bottom: 1.5rem;">Keahlian</h2>
+                <div class="card-grid">
+                    <div class="glass-card" style="padding: 1.2rem; border-radius: 1.2rem;">
+                        <h3>Accounting</h3>
+                        <p>Pengelolaan jurnal, pencatatan transaksi, dan penyusunan laporan keuangan.</p>
+                    </div>
+                    <div class="glass-card" style="padding: 1.2rem; border-radius: 1.2rem;">
+                        <h3>Finance</h3>
+                        <p>Analisis arus kas, pengelolaan anggaran, dan pengawasan pembiayaan sederhana.</p>
+                    </div>
+                    <div class="glass-card" style="padding: 1.2rem; border-radius: 1.2rem;">
+                        <h3>Administration</h3>
+                        <p>Dokumentasi, administrasi harian, dan koordinasi operasional yang teratur.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section-wrap">
+            <div class="page-shell">
+                <h2 class="gradient-text" style="margin-bottom: 1.5rem;">Pengalaman</h2>
+                <div class="glass-card" style="padding: 1.5rem; border-radius: 1.5rem;">
+                    <div class="timeline-item" style="margin-bottom: 1rem;">
+                        <h3 style="margin: 0 0 0.3rem;">Finance & Accounting Support</h3>
+                        <p style="margin: 0; color: #cbd5e1;">Mengelola pencatatan transaksi, dokumentasi, dan pelaporan berkala dengan fokus pada ketepatan dan efisiensi.</p>
+                    </div>
+                    <div class="timeline-item" style="margin-bottom: 1rem;">
+                        <h3 style="margin: 0 0 0.3rem;">Administration & Reporting</h3>
+                        <p style="margin: 0; color: #cbd5e1;">Menyusun dokumen administratif dan membantu memastikan proses kerja berjalan tertib dan sesuai standar.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3 style="margin: 0 0 0.3rem;">Business Process Support</h3>
+                        <p style="margin: 0; color: #cbd5e1;">Memberikan dukungan pada kebutuhan operasional dengan pendekatan yang sistematis dan terorganisir.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="service" class="section-wrap">
+            <div class="page-shell">
+                <h2 class="gradient-text" style="margin-bottom: 1.5rem;">Layanan</h2>
+                <div class="card-grid">
+                    <div class="glass-card" style="padding: 1.2rem; border-radius: 1.2rem;">
+                        <h3>Jurnal & Pelaporan</h3>
+                        <p>Penyusunan transaksi dan laporan keuangan yang rapi serta mudah dipahami.</p>
+                    </div>
+                    <div class="glass-card" style="padding: 1.2rem; border-radius: 1.2rem;">
+                        <h3>Administrasi Keuangan</h3>
+                        <p>Dukungan pencatatan, pengarsipan, dan pengelolaan dokumen keuangan harian.</p>
+                    </div>
+                    <div class="glass-card" style="padding: 1.2rem; border-radius: 1.2rem;">
+                        <h3>Analisa Dasar</h3>
+                        <p>Memberikan insight sederhana untuk membantu keputusan finansial yang lebih baik.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section-wrap">
+            <div class="page-shell">
+                <div class="glass-card" style="padding: 1.5rem; border-radius: 1.5rem;">
+                    <h2 class="gradient-text" style="margin-top: 0;">Hubungi Saya</h2>
+                    <p style="line-height: 1.8; color: #cbd5e1;">
+                        Jika Anda ingin berdiskusi terkait kebutuhan finance, accounting, atau administrasi, saya siap membantu.
+                    </p>
+                    <a href="mailto:rayyan@example.com" class="glass" style="display: inline-block; padding: 0.9rem 1.2rem; border-radius: 999px; margin-top: 0.5rem;">rayyan@example.com</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="padding: 1.5rem 0 2rem; text-align: center; color: #94a3b8;">
+        <div class="page-shell">
+            © <span id="year"></span> Rayyan. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
